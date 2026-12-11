@@ -48,11 +48,12 @@ I'm a passionate **Angular developer** and **UI designer** who brings ideas to l
 
 | Project | Description | Stack |
 |---------|-------------|-------|
+| [ecommerceApp](https://github.com/khaled-enaba/ecommerceApp) | E-commerce platform frontend | Angular + TypeScript |
+| [ecommerce_backend](https://github.com/khaled-enaba/ecommerce_backend) | E-commerce backend API with Express and MongoDB | Express + MongoDB |
 | [todo_list_frontend](https://github.com/khaled-enaba/todo_list_frontend) | Task management UI with color labels, inline editing, and collapsible descriptions | Angular 21 |
 | [todo_list_backend](https://github.com/khaled-enaba/todo_list_backend) | RESTful API for task CRUD operations with MongoDB | Express + MongoDB |
 | [todo_frontend](https://github.com/khaled-enaba/todo_frontend) | MEAN Stack todo list frontend application | Angular |
-| [ecommerceApp](https://github.com/khaled-enaba/ecommerceApp) | E-commerce platform frontend | Angular + TypeScript |
-| [ecommerce_backend](https://github.com/khaled-enaba/ecommerce_backend) | E-commerce backend API with Express and MongoDB | Express + MongoDB |
+
 
 </details>
 
